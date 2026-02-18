@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Hero</title>
+
+    <link rel="stylesheet" href="blog.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Blogs</div>
+
+        <nav class="menu">
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+            <!-- <a href="#">Apply Now</a> -->
+        </nav>
+    </header>
+
+
+    <!-- BLOG HERO -->
+    <section class="blog-hero">
+
+        <div class="hero-wrapper">
+
+            <!-- IMAGE SIDE -->
+            <div class="hero-image">
+
+                <img src="1.webp" alt="shop">
+            </div>
+
+            <!-- TEXT SIDE -->
+            <div class="hero-text">
+
+                <div class="meta">
+                    <span class="news">New!</span>
+                    <span>8 mins read</span>
+                </div>
+
+                <h1>
+                    Improving Patient Care with Smart 
+                    Clinical Management Systems
+                </h1>
+
+                <p>
+                    Healthcare providers today are adopting digital tools to enhance patient care,
+                    streamline administrative tasks, and improve clinical outcomes. From appointment
+                    automation to electronic health records, modern clinical systems are helping
+                    medical professionals.
+                </p>
+
+                <a href="#" class="read">Read More →</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <section class="blogs">
+
+        <div class="blogs-header">
+
+            <div>
+                <h2>Our Recent Blogs</h2>
+                <p>Stay Informed with Our Latest Insights</p>
+            </div>
+
+            <div class="nav-arrows">
+                <button id="prev" class="arrow-btn"><</button>
+                <button id="next" class="arrow-btn">></button>
+            </div>
+
+
+        </div>
+
+        <div class="blogs-wrapper">
+            <div class="blogs-track">
+
+                <!-- CARD 1 -->
+                <div class="blog-card">
+                    <img src="3.webp">
+                    <div class="meta">
+                        <span class="author">Dr. Aisha Roy</span>
+                        <span class="date">20 Apr 2024</span>
+                    </div>
+                    <h3>Digital Transformation in Healthcare: What Clinics Need to Know</h3>
+                    <p>Clinics are adopting digital systems to reduce paperwork and improve efficiency.</p>
+                    <a href="#">Read More →</a>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="blog-card">
+                    <img src="2.webp">
+                    <div class="meta">
+                        <span class="author">Dr. Rahul Sen</span>
+                        <span class="date">20 Apr 2024</span>
+                    </div>
+                    <h3>Enhancing Patient Experience Through Smart Appointment Scheduling</h3>
+                    <p>Automated scheduling reduces waiting time and improves patient satisfaction.</p>
+                    <a href="#">Read More →</a>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="blog-card">
+                    <img src="1.webp">
+                    <div class="meta">
+                        <span class="author">Dr. Meera Kapoor</span>
+                        <span class="date">20 Apr 2024</span>
+                    </div>
+                    <h3>Data-Driven Healthcare: Using Analytics for Better Decisions</h3>
+                    <p>Clinical analytics help doctors monitor treatment outcomes and patient trends.</p>
+                    <a href="#">Read More →</a>
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="blog-card">
+                    <img src="2.webp">
+                    <div class="meta">
+                        <span class="author">Dr. Vikram Das</span>
+                        <span class="date">22 Apr 2024</span>
+                    </div>
+                    <h3>Electronic Health Records: Benefits for Clinics and Hospitals</h3>
+                    <p>EHR systems ensure accurate patient history and better diagnosis support.</p>
+                    <a href="#">Read More →</a>
+                </div>
+
+                <!-- CARD 5 -->
+                <div class="blog-card">
+                    <img src="3.webp">
+                    <div class="meta">
+                        <span class="author">Dr. Neha Paul</span>
+                        <span class="date">24 Apr 2024</span>
+                    </div>
+                    <h3>Telemedicine: Expanding Healthcare Access in Remote Areas</h3>
+                    <p>Virtual consultations are transforming healthcare accessibility worldwide.</p>
+                    <a href="#">Read More →</a>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+    <script>
+
+        const track = document.querySelector(".blogs-track");
+        const next = document.getElementById("next");
+        const prev = document.getElementById("prev");
+
+        let index = 0;
+        const cardWidth = document.querySelector(".blog-card").offsetWidth + 30;
+
+        next.addEventListener("click", () => {
+            const totalCards = document.querySelectorAll(".blog-card").length;
+            const visibleCards = 3;
+
+            if (index < totalCards - visibleCards) {
+                index++;
+                track.style.transform = `translateX(-${index * cardWidth}px)`;
+            }
+        });
+
+        prev.addEventListener("click", () => {
+            if (index > 0) {
+                index--;
+                track.style.transform = `translateX(-${index * cardWidth}px)`;
+            }
+        });
+
+    </script>
+
+
+
+
+    <section class="tips">
+
+        <div class="tips-grid">
+
+            <div class="tip-card">
+                <h3>Patient Management</h3>
+                <a href="#">Read blogs →</a>
+            </div>
+
+            <div class="tip-card">
+                <h3>Clinic Automation</h3>
+                <a href="#">Read blogs →</a>
+            </div>
+
+            <div class="tip-card">
+                <h3>Medical Billing</h3>
+                <a href="#">Read blogs →</a>
+            </div>
+
+            <div class="tip-card">
+                <h3>Electronic Records</h3>
+                <a href="#">Read blogs →</a>
+            </div>
+
+            <div class="tip-card">
+                <h3>Telemedicine</h3>
+                <a href="#">Read blogs →</a>
+            </div>
+
+            <div class="tip-card">
+                <h3>Healthcare Analytics</h3>
+                <a href="#">Read blogs →</a>
+            </div>
+
+            <div class="tip-card">
+                <h3>Clinical Safety</h3>
+                <a href="#">Read blogs →</a>
+            </div>
+
+            <div class="tip-card">
+                <h3>Appointment Systems</h3>
+                <a href="#">Read blogs →</a>
+            </div>
+
+            <div class="tip-card">
+                <h3>Pharmacy Integration</h3>
+                <a href="#">Read blogs →</a>
+            </div>
+
+            <div class="tip-card">
+                <h3>Remote Monitoring</h3>
+                <a href="#">Read blogs →</a>
+            </div>
+
+            <div class="tip-card">
+                <h3>Insurance Processing</h3>
+                <a href="#">Read blogs →</a>
+            </div>
+
+            <div class="tip-card">
+                <h3>Hospital Operations</h3>
+                <a href="#">Read blogs →</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <section class="trending">
+
+        <div class="trending-container">
+
+            <!-- LEFT SIDE -->
+            <div class="trending-left">
+                <span class="tag">Tranding</span>
+
+                <h2>How Smart Clinic Software Improves Workflow Efficiency</h2>
+
+                <p>
+                    Modern clinical tools reduce manual workload and enhance 
+                    operational efficiency for medical staff.
+                </p>
+                <a href="#">View all blogs</a>
+
+                <!-- <div class="bg-icon">
+        <img src="doctor.png">
+      </div> -->
+            </div>
+
+
+            <!-- RIGHT SIDE ARTICLES -->
+            <div class="trending-right">
+
+                <!-- ARTICLE -->
+                <div class="trend-item">
+                    <img src="2.webp">
+
+                    <div class="trend-content">
+                        <span class="category">Patient Care</span>
+                        <h4>Personalized Treatment Plans Using Digital Health Records</h4>
+                        <p>Electronic patient records allow doctors to deliver 
+                            personalized and data-driven treatment.</p>
+                        <a href="#">Read More →</a>
+                    </div>
+                </div>
+
+
+                <div class="trend-item">
+                    <img src="3.webp">
+
+                    <div class="trend-content">
+                        <span class="category">Clinical Technology</span>
+                        <h4>How Smart Clinic Software Improves Workflow Efficiency</h4>
+                        <p>Modern clinical tools reduce manual workload and enhance 
+                        operational efficiency for medical staff.
+                        </p>
+                        <a href="#">Read More →</a>
+                    </div>
+                </div>
+
+
+                <!-- <div class="trend-item">
+        <img src="3.webp">
+
+        <div class="trend-content">
+          <span class="category">Hospitality</span>
+          <h4>Hospitality Harmony: Transforming Guest Experience with Hotel POS Systems</h4>
+          <p>Hotel POS systems also play a crucial role in enhancing room service and dining experiences...</p>
+          <a href="#">Read More →</a>
+        </div>
+      </div> -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="newsletter">
+
+        <div class="newsletter-container">
+
+            <!-- LEFT CONTENT -->
+            <div class="newsletter-left">
+                <h2>Enhancing Care Delivery Through Connected Healthcare Systems</h2>
+                <p>Support better diagnosis, faster communication, and seamless patient experiences with digital tools.</p>
+            </div>
+
+            <!-- RIGHT FORM -->
+            <div class="newsletter-right">
+
+                <span class="news-tag">Newsletter</span>
+
+                <p>Subscribe to our newsletter to get the latest Blogs news</p>
+
+                <div class="subscribe-box">
+                    <input type="email" placeholder="What’s your email?">
+                    <button>Subscribe</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- COLUMN 1 -->
+            <div class="footer-col">
+                <h4>Customers</h4>
+                <a href="#">Patient Login</a>
+                <a href="#">Appointment Status</a>
+                <a href="#">Health Records</a>
+            </div>
+
+            <!-- COLUMN 2 -->
+            <div class="footer-col">
+                <h4>Products & Resources</h4>
+                <a href="#">Clinic Software</a>
+                <a href="#">EHR System</a>
+                <a href="#">Billing Software</a>
+            </div>
+
+            <!-- COLUMN 3 -->
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="#">About Clinic</a>
+                <a href="#">Medical Team</a>
+                <a href="#">Careers</a>
+            </div>
+
+        </div>
+
+
+        <!-- BOTTOM ROW -->
+        <div class="footer-bottom">
+            <div class="footer-socials">
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+                <a href="#">Facebook</a>
+                <a href="#">LinkedIn</a>
+            </div>
+
+            <div class="copyright">
+                © 2024 Clinic. All rights reserved
+            </div>
+        </div>
+
+
+    </footer>
+
+
+
+    <a href="#" class="fixed-cta">
+        Apply Now
+    </a>
+
+
+
+</body>
+
+</html>
